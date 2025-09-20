@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Explorer - Navy & Orange Theme</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Anime Explorer</h1>
+            <p class="subtitle">Discover your next favorite anime series</p>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All Anime</button>
+                <button class="filter-btn" data-filter="tv">TV Series</button>
+                <button class="filter-btn" data-filter="movie">Movies</button>
+                <button class="filter-btn" data-filter="ova">OVA</button>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search for anime...">
+                <button id="search-btn">Search</button>
+            </div>
+        </header>
+
+        <div class="loader" id="loader">
+            <div class="loader-spinner"></div>
+            <p>Loading anime data...</p>
+        </div>
+
+        <div class="anime-grid" id="anime-grid">
+            <!-- Anime cards will be inserted here -->
+        </div>
+
+        <div class="pagination" id="pagination">
+            <button class="page-btn" id="prev-page">Previous</button>
+            <div class="page-info" id="page-info">Page 1</div>
+            <button class="page-btn" id="next-page">Next</button>
+        </div>
+
+        <div class="anime-detail" id="anime-detail">
+            <!-- Single anime detail view will be inserted here -->
+        </div>
+
+        <footer>
+            <p>Data provided by Jikan API | Anime Explorer © 2023</p>
+        </footer>
+    </div>
+
+    <script src="script.js">
+        
+    </script>
+</body>
+</html>
